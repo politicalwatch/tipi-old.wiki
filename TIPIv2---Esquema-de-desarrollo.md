@@ -9,7 +9,7 @@ Ejemplo de software: [Luigi](https://github.com/spotify/luigi)
 
 ####Motor de expresiones regulares
 
-####Sistema de alertas
+####Sistema personalizado de alertas
 
 Cambiar el envío de de correos (de Mandrill a Sparkpost)
 Valorar otras opciones de alertas tipo Bots de Telegram
