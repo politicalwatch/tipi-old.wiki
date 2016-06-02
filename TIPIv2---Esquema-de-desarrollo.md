@@ -1,3 +1,13 @@
+### Cronograma estimado
+
+* 13/06/16 Limpiar proyecto
+* 13/06/16 Mejoras en la web
+* 13/06/16 Ampliar diccionarios
+* 01/08/16 Categorízación de iniciativas
+* 15/08/16 Sistema personalizado de alertas
+* 22/08/16 Mejorar la obtención de datos
+
+---------------------------------
 ####Limpiar proyecto
 
 ####Mejorar la obtención de datos
