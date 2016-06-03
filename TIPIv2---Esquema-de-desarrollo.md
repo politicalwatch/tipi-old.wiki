@@ -1,8 +1,8 @@
 ### Cronograma estimado
 
 * 13/06/16 Limpiar proyecto
-* 25/06/16 Mejoras en la web
-* 25/06/16 Ampliar diccionarios
+* 25/07/16 Mejoras en la web
+* 25/07/16 Ampliar diccionarios
 * 01/08/16 Categorízación de iniciativas
 * 15/08/16 Sistema personalizado de alertas
 * 22/08/16 Mejorar la obtención de datos
