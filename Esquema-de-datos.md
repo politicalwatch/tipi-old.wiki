@@ -1,7 +1,7 @@
 ## Iniciativas (referencias):
 * titulo [String]
 * ref [String]
-* tipo [Integer]
+* tipo [String]
 * tipotexto [String]
 * autor_diputado [Array(String)]
 * autor_grupo [Array(String)]
