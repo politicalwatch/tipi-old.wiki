@@ -1,4 +1,4 @@
-## Iniciatuivas (referencias):
+## Iniciativas (referencias):
 * titulo [String]
 * ref [String]
 * tipo [Integer]
