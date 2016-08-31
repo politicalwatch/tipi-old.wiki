@@ -22,3 +22,6 @@
   * dictgroup1 [Boolean]
   * dictgroup2 [Boolean]
   * ...
+* quepasocon [String]
+* quepasocon_moreinfo [String]
+* original [String]
